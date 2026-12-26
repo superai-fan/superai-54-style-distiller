@@ -1,0 +1,30 @@
+{
+  "id": "superai-54",
+  "slug": "style-distiller",
+  "name_en": "SuperAI Viral Style Distiller",
+  "name_zh": "SuperAI 爆款文风提炼器",
+  "version": "1.0.0",
+  "category": "ecommerce-growth",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "writing",
+    "marketing",
+    "copywriting",
+    "ecommerce",
+    "matrix",
+    "爆款文案",
+    "文风迁移",
+    "电商种草"
+  ],
+  "summary_en": "Distills rhetorical structure, hooks, and tone guidelines from reference copy into reusable SKILL.md style templates.",
+  "summary_zh": "从参考范文中提炼开头钩子、节奏结构与语气规范，沉淀为可复用的 SKILL.md 爆款文风模板。",
+  "homepage": "https://superai.fan/plugins/style-distiller",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,8 @@
+{
+  "name": "style-dna-bridge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "build": "tsc", "test": "vitest" },
+  "devDependencies": { "@types/node": "^22.10.2", "typescript": "^5.7.2", "vitest": "^3.0.5" }
+}
